@@ -49,6 +49,7 @@ A list of cursor topics.
 
 ## Other
 
+- [HuddleUp](https://github.com/anandsundaramoorthysa/huddleup): Open-source CLI tool that lets teams hand off work-in-progress Cursor sessions. Snapshot your session (git diff, open files, chat history) — teammates resume in one command. Works across Cursor, Claude Code, Codex, Copilot, and Windsurf. ![GitHub Repo stars](https://img.shields.io/github/stars/anandsundaramoorthysa/huddleup)
 - [Older versions Cursor](https://github.com/oslook/cursor-ai-downloads): Provide links to download older versions of Cursor. ![GitHub Repo stars](https://img.shields.io/github/stars/oslook/cursor-ai-downloads)
 - [curxy](https://github.com/ryoppippi/curxy): Simple proxy worker for using ollama in cursor. ![GitHub Repo stars](https://img.shields.io/github/stars/ryoppippi/curxy)
 - [CursorFocus](https://github.com/Dror-Bengal/CursorFocus): A lightweight tool that maintains a focused view of your project structure and environment. CursorFocus automatically tracks your project files, functions, and environment variables, updating every 60 seconds to keep you informed of changes. ![GitHub Repo stars](https://img.shields.io/github/stars/Dror-Bengal/CursorFocus)
